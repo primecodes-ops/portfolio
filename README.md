@@ -22,7 +22,6 @@ Put these files in `assets/` (the page shows a placeholder until each one exists
 | File | What it is |
 | --- | --- |
 | `cadence-demo.gif` | short screen recording of Cadence (login, then decade summary) |
-| `work-1.jpg` to `work-4.jpg` | design pieces; edit their titles in `index.html` |
 
 ## Then edit these spots in `index.html`
 
