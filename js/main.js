@@ -255,6 +255,25 @@
     card.addEventListener('click', e => { e.preventDefault(); openProject(+card.dataset.index); });
   });
 
+  /* ---------- Demo videos: play only while visible (saves battery and bandwidth) ---------- */
+  const demoVideos = $$('video.demo-video');
+  if (demoVideos.length) {
+    const videoObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        const v = e.target;
+        if (e.isIntersecting) v.play().catch(() => {});
+        else v.pause();
+      });
+    }, { threshold: 0.25 });
+    demoVideos.forEach(v => {
+      if (reduceMotion) {                       // visitors who asked for less motion get a normal player
+        v.removeAttribute('autoplay'); v.pause(); v.controls = true;
+      } else {
+        videoObserver.observe(v);
+      }
+    });
+  }
+
   /* ---------- Copy email + toast ---------- */
   const toast = $('.toast');
   const toastMsg = $('.toast-msg');

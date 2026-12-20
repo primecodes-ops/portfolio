@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Angela Krystelle Primavera | Backend Engineering Intern</title>
+<title>Angela Krystelle Primavera | Backend AI Engineering Intern</title>
 <meta name="description" content="Portfolio of Angela Krystelle Primavera, backend engineering intern at Flyrank AI. Python, FastAPI, PostgreSQL, Docker and AWS.">
 <meta name="theme-color" content="#3B97ED">
 
@@ -164,7 +164,7 @@
                   </div>
                   <img src="assets/taskmanager-demo.png" alt="Screenshot of the Task Manager API running" loading="lazy" onerror="this.remove()">
                 </div>
-                <figcaption>The demo uses a function that gets a task by its ID, in this case, id 2.</figcaption>
+                <figcaption>Get a task by its id, in this case, id 2.</figcaption>
               </figure>
             </div>
           </details>
@@ -278,17 +278,20 @@
           <details class="acc" open>
             <summary><span>Demo</span><span class="chev" aria-hidden="true"></span></summary>
             <div class="acc-body">
-              <!-- Add your GIF at assets/cadence-demo.gif (login, then the decade summary) -->
+              <!-- Add your screen recording as assets/cadence-demo.mp4 (and optionally cadence-demo.webm). See README for the ffmpeg commands. -->
               <figure class="demo">
                 <div class="browser"><span></span><span></span><span></span><em>localhost:8000</em></div>
                 <div class="demo-media">
                   <div class="demo-ph">
                     <svg class="ph-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
-                    <span>Add a screenshot or GIF here</span><code>assets/cadence-demo.gif</code>
+                    <span>Add a short screen recording here</span><code>assets/cadence-demo.mp4</code>
                   </div>
-                  <img src="assets/cadence-demo.gif" alt="Cadence running locally: Spotify login, then the decade summary" loading="lazy" onerror="this.remove()">
+                  <video class="demo-video" autoplay muted loop playsinline preload="metadata" aria-label="Cadence running locally: Spotify login, then the decade summary">
+                    <source src="assets/cadence-demo.webm" type="video/webm">
+                    <source src="assets/cadence-demo.mp4" type="video/mp4" onerror="this.parentElement.remove()">
+                  </video>
                 </div>
-                <figcaption>Cadence running locally: Spotify login, then the decade summary.</figcaption>
+                <figcaption>Cadence running locally: Spotify login, then the decade summary, all top artists, and top 5 artist.</figcaption>
               </figure>
             </div>
           </details>
